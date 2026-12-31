@@ -56,22 +56,6 @@ My planned learning journey:
 | Development Tools | VS Code, Jupyter Notebook, Git, GitHub |
 | Research Resources | Google Scholar, arXiv, Semantic Scholar |
 
-## 📂 Repository Structure
-
-```text
-python-to-ai-research/
-│
-├── 01_Python_Fundamentals/
-├── 02_Python_Libraries/
-├── 03_Data_Science_Projects/
-├── 04_Digital_Image_Processing/
-├── 05_Mathematics_Statistics/
-├── 06_Machine_Learning/
-├── 07_Deep_Learning/
-├── 08_Generative_AI/
-├── 09_Agentic_AI/
-└── 10_AI_Research/
-```
 
 Each section will contain relevant notes, practice exercises, implementations, experiments, and projects as I progress.
 
